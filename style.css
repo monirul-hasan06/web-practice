@@ -5,13 +5,17 @@
 }
 
 body{
-    background-color:aquamarine;
+    background-color:rgb(37, 150, 190);
 }
 
 div>p{
-    color:rgb(148, 136, 7);
+    color:rgb(238, 238, 228);
 }
 
 a{
-    color:blue;
+    color:rgb(209, 219, 11);
+}
+
+a:hover{
+    color:rgb(4, 234, 65);
 }
