@@ -3,3 +3,15 @@
     margin: 10px;
 
 }
+
+body{
+    background-color:aquamarine;
+}
+
+div>p{
+    color:rgb(148, 136, 7);
+}
+
+a{
+    color:blue;
+}
